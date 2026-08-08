@@ -1,0 +1,14 @@
+{
+  "name": "bc-veiculos",
+  "version": "1.0.0",
+  "description": "Sistema de Concessionaria de veiculos desenvolvido em Node.js",
+  "type": "commonjs",
+  "main": "Concessionária.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node Concessionária.js"
+  },
+  "author": "Bruno Costa"
+
+}
+
