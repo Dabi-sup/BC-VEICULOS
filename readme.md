@@ -22,7 +22,6 @@ Como Executar:
 
 ---------------------------------------------------
 Futuras melhorias:
--Sistema de saldo 
 -criação de uma interface visual
 
 ---------------------------------------------------
